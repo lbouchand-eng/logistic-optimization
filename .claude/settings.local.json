@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import pypdf; print\\('ok'\\)\")",
+      "Bash(python -c \"import PyPDF2; print\\('ok'\\)\")",
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(python3)",
+      "Bash(python baseline_model.py)",
+      "Bash(\"venv/Scripts/python.exe\" -c \"import pulp; print\\('PuLP version:', pulp.__version__\\)\")",
+      "Bash(\"venv/Scripts/python.exe\" scenario_modeling.py)",
+      "Bash(venv/Scripts/python.exe -c ':*)",
+      "Bash(ls *)"
+    ]
+  }
+}

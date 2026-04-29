@@ -1,0 +1,103 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.sublime-project
+.sublime-workspace
+*.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local
+
+# Project-specific outputs (generated files)
+outputs/results/*.json
+outputs/results/*.csv
+outputs/results/*.txt
+outputs/charts/*.png
+outputs/maps/*.html
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables (NEVER commit credentials)
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+
+# Large data files (if any)
+*.xlsx.bak
+*.xlsm
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Keep the actual Excel input file and docs
+!Data2026.xlsx
+!requirements.txt
+!presentation_outline.md
+!README.md
+!SETUP.md
+!QUICKSTART.md
+!ARCHITECTURE.md
+!CONTRIBUTING.md
+
+# Keep output structure but ignore generated files
+!outputs/results/.gitkeep
+!outputs/charts/.gitkeep
+!outputs/maps/.gitkeep
